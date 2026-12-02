@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vercel
+*.log
+
+# Local env and editor/tool settings
+.env
+.env.*
+!.env.example
+.claude/
